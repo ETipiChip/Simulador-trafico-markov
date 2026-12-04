@@ -1,0 +1,33 @@
+SIMULADOR DE TRAFICO URBANO - Algebra Lineal
+=============================================
+
+Como correrlo
+--------------
+1. Instalar Python 3 (si no lo tenes ya): https://www.python.org/downloads/
+2. Abrir una terminal en esta carpeta e instalar la dependencia:
+
+       pip install -r requirements.txt
+
+   (pygame-ce es un fork de pygame, 100% compatible; si falla podes
+   probar "pip install pygame" en su lugar)
+
+3. Ejecutar:
+
+       python trafico_pygame.py
+
+Controles
+---------
+Clic izquierdo en un nodo        -> activa/desactiva el semaforo ahi
+Clic izquierdo en una calle      -> abre/cierra ese carril
+Shift + clic en una calle        -> abre/cierra la calle completa (ida y vuelta)
+Clic derecho en una calle        -> fuerza un accidente temporal ahi
+Flechas ARRIBA / ABAJO           -> ajustan el semaforo del ultimo nodo tocado
+Rueda del mouse                  -> zoom
+Clic central (rueda) + arrastrar -> mover el mapa
+1, 2, 3, 4                       -> escenarios predefinidos (hora pico, accidente
+                                     multiple, obras viales, reset)
+TAB                               -> panel con la matriz de transicion, el estado
+                                     estacionario y el analisis matematico en vivo
+ESPACIO                           -> pausa (se congela todo, incluidos los semaforos)
+R                                 -> reinicia la simulacion
+ESC                               -> salir
